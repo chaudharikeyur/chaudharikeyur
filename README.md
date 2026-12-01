@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Keyur Chaudhari</h1>
-<h3 align="center">A passionate Software developer from India</h3>
+<h3 align="center">A passionate Software Engineer from India</h3>
 
-- 🌱 I’m currently learning **Software Architecture Designing**
+- 🌱 I’m currently learning **Software's Architectural Designing**
 
 - 👨‍💻 All of my projects are available at [https://spontaneous-lollipop-0a7884.netlify.app/])
 
