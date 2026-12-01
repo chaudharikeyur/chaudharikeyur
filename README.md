@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Keyur Chaudhari</h1>
 <h3 align="center">A passionate Software developer from India</h3>
 
-- 🌱 I’m currently learning **NexJs**
+- 🌱 I’m currently learning **Software Architecture Designing**
 
 - 👨‍💻 All of my projects are available at [https://spontaneous-lollipop-0a7884.netlify.app/])
 
-- 💬 Ask me about **ReactJs , NodeJS , UI5 , JavaScript and MySQL**
+- 💬 Ask me about **ReactJs , NodeJS , Django ,  UI5 , JavaScript , Python and MySQL**
 
 - 📫 How to reach me **keyurchaudhari300@gmail.com**
 
