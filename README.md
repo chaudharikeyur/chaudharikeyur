@@ -3,7 +3,7 @@
 
 - 🌱 I’m currently learning **Software's Architectural Designing**
 
-- 👨‍💻 All of my projects are available at [https://spontaneous-lollipop-0a7884.netlify.app/])
+- 👨‍💻 All of my projects are available at [[https://spontaneous-lollipop-0a7884.netlify.app/](https://luminous-churros-34cb5e.netlify.app/#projects)])
 
 - 💬 Ask me about **ReactJs , NodeJS , Django ,  UI5 , JavaScript , Python and MySQL**
 
